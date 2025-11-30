@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Attendance Verified</title>
+    <!-- Link to Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" xintegrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Optional: Link for Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <style>
+        body {
+            background-color: #e9ecef; /* Light gray background */
+        }
+        .success-box {
+            max-width: 450px;
+            margin-top: 100px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- Success Confirmation Box -->
+    <div class="card success-box mx-auto shadow-lg border-0">
+        <div class="card-header bg-success text-white text-center py-3">
+            <h2 class="h4 mb-0">
+                <i class="bi bi-person-check-fill me-2 fs-4"></i> ATTENDANCE SUCCESS
+            </h2>
+        </div>
+
+        <div class="card-body p-5 text-center">
+            <i class="bi bi-check-circle-fill text-success" style="font-size: 3rem;"></i>
+
+            <h3 class="card-title mt-3 text-success">Verification Complete!</h3>
+
+            <!-- The dynamic success message is inserted here. -->
+            <p class="lead mt-4 mb-4">
+                Attendance marked for pass: <br><strong class="text-primary fs-5">${passId}</strong>
+            </p>
+
+            <!-- Action button to return to verification screen -->
+            <a href="verify.html" class="btn btn-outline-info w-75">
+                <i class="bi bi-arrow-left-circle me-1"></i> Scan Next QR
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- Link to Bootstrap JS (Optional) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
